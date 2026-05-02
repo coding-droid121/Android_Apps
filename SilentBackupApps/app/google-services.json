@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89869717962",
+    "project_id": "my-private-backup-8215a",
+    "storage_bucket": "my-private-backup-8215a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89869717962:android:bdda41aa6044ca28f4ff33",
+        "android_client_info": {
+          "package_name": "com.apps.silentbackupapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSPzE__ZOc1opxis-nZ1oXhaBpTegFupA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
